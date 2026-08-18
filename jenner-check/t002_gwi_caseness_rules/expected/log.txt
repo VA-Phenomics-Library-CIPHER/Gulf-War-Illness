@@ -1,0 +1,61 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT l_yesno defined (3 ranges).
+NOTE: FORMAT l_Rate defined (5 ranges).
+NOTE: FORMAT l_RevisedRate defined (6 ranges).
+NOTE: DATA GWI_PartB2_and_PartC1_stub
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote GWI_PartB2_and_PartC1_stub (6 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA GWI_PartB2
+
+
+NOTE: Read 6 rows from GWI_PartB2_and_PartC1_stub.
+NOTE: Wrote GWI_PartB2 (6 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA GWI_PartC1
+
+
+NOTE: Read 6 rows from GWI_PartB2_and_PartC1_stub.
+NOTE: Wrote GWI_PartC1 (6 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA GWI_PartB3
+
+
+NOTE: Read 6 rows from GWI_PartB2.
+NOTE: Wrote GWI_PartB3 (6 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA GWI_PartB4
+
+
+NOTE: Read 6 rows from GWI_PartB3.
+NOTE: Wrote GWI_PartB4 (6 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA GWI_PartC2
+
+
+NOTE: Read 6 rows from GWI_PartC1.
+NOTE: Wrote GWI_PartC2 (6 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=GWI_PartB4
+
+NOTE: PROC PRINT completed: 6 observations printed, 5 variables
+NOTE: PROC PRINT data=GWI_PartC2
+
+NOTE: PROC PRINT completed: 6 observations printed, 5 variables

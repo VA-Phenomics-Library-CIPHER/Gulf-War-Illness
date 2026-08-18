@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_gwi_caseness_rules",
+  "source_file": "GWI_(05)_KS_PartB3.sas, GWI_(06)_KS_PartB4.sas, GWI_(08)_CDC_PartC2.sas",
+  "source_blob_sha": "N/A - three files chained; see meta notes",
+  "source_commit": "4ba40bffe591d588954857e7283dc85bc508403b",
+  "notes": "The repo's Kansas and CDC GWI caseness decision rules, unmodified from GWI_(05)_KS_PartB3.sas, GWI_(06)_KS_PartB4.sas, and GWI_(08)_CDC_PartC2.sas -- none of which use the ARRAY/DO_OVER macro library (unlike GWI_(02)-(04)/(07), covered in t001, which do and currently hit a confirmed Jenner macro-processor bug, filed separately). A synthetic domain-level dataset (6 respondents exercising clear-case, clear-non-case, exclusion-override, and missing/indeterminate branches, all fabricated) built in autoexec.sas stands in for the output of the repo's macro-driven symptom-to-domain steps. Two PROC PRINTs added at the end to surface the final KS_GWI/CDC_GWI calls per respondent."
+}
